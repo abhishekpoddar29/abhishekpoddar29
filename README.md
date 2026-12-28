@@ -1,128 +1,55 @@
-<div align="center">
+# Abhishek Poddar
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hey,%20I'm%20Abhishek!%20👋&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Developer%20%7C%20AI%20Engineer%20%7C%20Agentic%20AI%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
+**AI Systems Engineer · Local-First & Verifiable Agent Infrastructure**  
+Bangalore, India
 
-<a href="https://linkedin.com/in/abhishek-poddar5829">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:abhishekpoddar5829@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=abhiramos29&style=for-the-badge&color=blueviolet&label=Profile+Views"/>
+I build AI software that people can actually trust with real work. Most AI tools ask you to either upload private data to a third-party cloud or hand an agent unrestricted access to your machine. My work focuses on the opposite approach — keeping data local, enforcing hard safety boundaries in code, and verifying results before anything touches real files or records.
 
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6E40C9&center=true&vCenter=true&width=600&lines=AI+%26+Agentic+Systems+Builder+%F0%9F%A4%96;Multi-Agent+Workflow+Engineer+%F0%9F%94%97;Always+building+something+cool+%E2%9A%A1" alt="Typing SVG"/>
-
-</div>
+[![Website](https://img.shields.io/badge/AXIOM_Website-0D1117?style=flat-square&logo=cloudflare&logoColor=38BDF8)](https://axiom-workspace.abhiramos5829.workers.dev/)
+[![PyPI](https://img.shields.io/badge/PyPI-axiom--workspace-0D1117?style=flat-square&logo=pypi&logoColor=38BDF8)](https://pypi.org/project/axiom-workspace/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhishek_Poddar-0D1117?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-poddar5829)
+[![Email](https://img.shields.io/badge/Email-Contact-0D1117?style=flat-square&logo=gmail&logoColor=white)](mailto:abhishekpoddar5829@gmail.com)
 
 ---
 
-## 🧑‍💻 About Me
+## What I'm Building
 
-```python
-class Abhishek:
-    role       = "Software Developer & AI Engineer"
-    experience = "2+ years"
-    location   = "India 🇮🇳"
-    education   = {
-        "degree"      : "B.Tech",
-        "university"  : "Ramaiah University, Bangalore",
-        "graduated"   : 2024,
-        "focus"       : ["Computer Science", "Software Engineering"]
-    }
+### [AXIOM](https://github.com/abhishekpoddar29/AXIOM) — Local-First AI Engineering Workspace *(Public Beta `v0.1.0` · AGPL-3.0)*
+A private AI workspace that runs directly on your own computer (`127.0.0.1`) instead of a remote cloud server.
+- **How it works in simple terms:** When you ask AXIOM to edit a project, it never touches your real folder first. It makes an isolated working copy, runs tests and automated browser UI checks inside an offline Docker sandbox, shows you the proof and diff, and only updates your real files after you approve.
+- **Why it matters:** Your code, personal chats, and long-term project memory stay on your own disk, sensitive files like `.env` and `.git` are blocked automatically, and it works with free beta credits or your own API key (BYOK).
+- **Try it:** `uv tool install axiom-workspace` · [Live Site & Docs](https://axiom-workspace.abhiramos5829.workers.dev/) · [PyPI](https://pypi.org/project/axiom-workspace/)
 
-    skills     = ["Full-Stack Dev", "Backend Engineering",
-                  "Agentic AI", "Generative AI"]
+### MUNSHI — Human-Verified AI Bookkeeping System *(Private Build)*
+A mobile-first financial operations app built for real-world billing and accounting workflows (React Native Expo + FastAPI + LangGraph + PostgreSQL).
+- **How it works in simple terms:** Snap photos of receipts or bills in rapid bursts; MUNSHI stores them safely, extracts line items and totals in the background, and pauses on clean mobile review cards so a human approves every entry before anything is written to accounting software (Zoho).
+- **Why it matters:** Financial dashboards and transaction histories only display verified, reconciled entries — never unconfirmed AI guesses.
 
-    currently  = ["Building Agentic AI applications",
-                  "Exploring Multi-Agent Workflows",
-                  "Deploying AI products on Hugging Face"]
+### Jarvis 2.0 — Unified Multimodal Personal Assistant *(Personal Build)*
+A voice, text, and image personal assistant designed around a single orchestration brain (LangGraph + FastAPI + React + semantic memory).
+- **How it works in simple terms:** Connects research, task tracking, email, calendar, and media into one stateful workflow with spoken or click-based human approval before taking external actions.
 
-    fun_fact   = "Turned 'I hate doing this manually' into a career 😅🤖"
-```
+### Independent Research — Compiler-Governed Multi-Agent Runtime *(AARHA)*
+Exploring how to make multi-agent AI teams both cheaper and more reliable.
+- **Core idea:** Instead of keeping expensive, bloated chat histories alive inside every worker agent, a central stateful "compiler" owns the task state, recruits lightweight temporary specialists on demand, reconstructs only the exact context each specialist needs, and selectively repairs only affected work when something changes.
 
 ---
 
-## 🚀 Current Focus
+## Core Engineering Focus
 
-<div align="center">
-
-| 🤖 Agentic AI | ✨ Generative AI | 🔗 Multi-Agent Workflows |
-|:---:|:---:|:---:|
-| 🌐 FastAPI & Backend | 💻 Full Stack Apps | 📊 DSA |
-
-</div>
-
----
-
-## 🌟 Featured Projects
-
-### 🎵 Melody AI — *Your Personal Music Agent*
-> An Agentic AI-powered music recommendation platform. Tell it your mood, language, and vibe — it asks smart follow-up questions and hand-picks 5 songs with Spotify & YouTube links, all through a multi-agent workflow.
-
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=google&logoColor=white)
-![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI_Agents_SDK-412991?style=flat-square&logo=openai&logoColor=white)
-![Gradio](https://img.shields.io/badge/Gradio-FF4B4B?style=flat-square&logo=gradio&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-
-🔗 **[Try it live →](https://huggingface.co/spaces/abhiramos29/melody-ai-music-agent)**
+| Area | What I Work With |
+| :--- | :--- |
+| **Agentic Systems & Runtime Safety** | LangGraph, DeepAgents, MCP, Human-in-the-Loop Approval Flows, Sandboxed Execution |
+| **Backend & Infrastructure** | Python, FastAPI, Docker, PostgreSQL, SQLite (FTS5 + Semantic Memory), Fly.io, Cloudflare |
+| **Frontend & Mobile** | React, TypeScript, React Native (Expo), Tailwind CSS, Vite |
+| **Packaging & Delivery** | `uv`, PyPI Trusted Publishing, Multi-Arch GHCR Container Releases, GitHub Actions |
 
 ---
 
-### 🤖 Personal Career Agent — *Ask Anything About Me*
-> An AI-powered personal assistant that answers questions about my career, projects, and skills using RAG, document understanding, and contextual memory. Think of it as a smarter, always-available version of my resume.
+## Background & Collaboration
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-FF6F00?style=flat-square)
-![LLMs](https://img.shields.io/badge/LLMs-000000?style=flat-square)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+- **Experience:** 2+ years building full-stack software, backend systems, and production AI workflows.
+- **Education:** B.Tech in Computer Science & Engineering, Ramaiah University, Bangalore (2024).
+- **Open to:** Early beta feedback on AXIOM, security audits/discussions on local-first AI containment, and collaborating with engineers and researchers building trustworthy agent systems.
 
-🔗 **[Try it live →](https://huggingface.co/spaces/abhiramos29/personal-career-agent)**
-
----
-
-## 💻 Tech Stack
-
-### 🖥️ Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### ⚙️ Frameworks & Tools
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Gradio](https://img.shields.io/badge/Gradio-FF4B4B?style=for-the-badge&logo=gradio&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
-
-### 🤖 AI & Emerging Tech
-![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-000000?style=for-the-badge)
-![CrewAI](https://img.shields.io/badge/CrewAI-FF4B4B?style=for-the-badge)
-![OpenAI Agents SDK](https://img.shields.io/badge/OpenAI_Agents_SDK-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG_Systems-FF6F00?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-00C7B7?style=for-the-badge)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abhishekpoddar29&theme=tokyonight&hide_border=true" height="165"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
-
-*"The best way to predict the future is to build it." — Let's build something amazing together 🚀*
-
-</div>
+If you're testing AXIOM or working on AI security and agent runtimes, feel free to open an issue or reach out at [abhishekpoddar5829@gmail.com](mailto:abhishekpoddar5829@gmail.com).
